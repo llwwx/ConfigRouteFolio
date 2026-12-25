@@ -1,0 +1,26 @@
+{
+  "source": {
+    "agent": {
+      "model": "m",
+      "timeout": 20
+    },
+    "enabled": true
+  },
+  "mappings": [
+    {
+      "from": "/agent/model",
+      "to": "/runtime/model"
+    },
+    {
+      "from": "/agent/timeout",
+      "to": "/runtime/timeout"
+    },
+    {
+      "from": "/enabled",
+      "to": "/enabled"
+    }
+  ],
+  "required": [
+    "/runtime/model"
+  ]
+}

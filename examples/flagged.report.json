@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "ok": false,
+  "summary": {
+    "source_leaves": 3,
+    "mapped_leaves": 3,
+    "errors": 1,
+    "omitted": 0,
+    "required_missing": 0
+  },
+  "details": {
+    "preview": null,
+    "errors": [
+      {
+        "to": "/runtime/timeout",
+        "reason": "target_prefix_collision"
+      }
+    ],
+    "omitted": [],
+    "required_missing": []
+  }
+}
