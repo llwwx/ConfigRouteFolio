@@ -1,0 +1,23 @@
+{
+  "source": {
+    "model": "local",
+    "legacy_flag": false
+  },
+  "mappings": [
+    {
+      "from": "/model",
+      "to": "/runtime/model"
+    }
+  ],
+  "retire": {
+    "/legacy_flag": "removed in v2"
+  },
+  "defaults": {
+    "/runtime/timeout": 30,
+    "/runtime/model": "fallback"
+  },
+  "required": [
+    "/runtime/model",
+    "/runtime/timeout"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "ok": true,
+  "summary": {
+    "source_leaves": 2,
+    "mapped_leaves": 1,
+    "errors": 0,
+    "omitted": 0,
+    "required_missing": 0,
+    "retired": 1,
+    "defaulted": 1
+  },
+  "details": {
+    "preview": {
+      "runtime": {
+        "model": "local",
+        "timeout": 30
+      }
+    },
+    "errors": [],
+    "omitted": [],
+    "required_missing": [],
+    "retired": {
+      "/legacy_flag": "removed in v2"
+    },
+    "defaulted": [
+      "/runtime/timeout"
+    ]
+  }
+}

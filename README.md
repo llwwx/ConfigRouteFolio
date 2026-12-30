@@ -12,6 +12,24 @@
 
 </div>
 
+## One minute · Migrate to a version with different fields
+
+The new runtime removes `/legacy_flag` and requires `/runtime/timeout`. Record `"retire":{"/legacy_flag":"removed in v2"}` and `"defaults":{"/runtime/timeout":30}`. The mapped model wins over its fallback.
+
+Run from the checkout with Python 3.11+. No install needed.
+
+```bash
+python configroutefolio.py examples/retire_and_default.json --json
+```
+
+[Input](examples/retire_and_default.json) · [Full report](examples/retire_and_default.report.json) · Exit `0` · `details.preview`
+
+```json
+{"runtime": {"model": "local", "timeout": 30}}
+```
+
+Use JSON Pointer keys up to 60 segments. Retire only existing, unmapped source leaves with a nonblank reason. Defaults fill missing destination leaves, including required fields. Arrays and empty objects are leaves. Prefix collisions still block the preview. Inspect `details.retired` and `details.defaulted` before applying a migration externally. No configuration files are written.
+
 ## Why ConfigRouteFolio?
 
 - A required leaf disappears.

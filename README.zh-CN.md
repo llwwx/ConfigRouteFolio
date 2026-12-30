@@ -12,6 +12,24 @@
 
 </div>
 
+## 一分钟上手 · 迁移到字段不同的新版本
+
+新版运行时移除 `/legacy_flag`，新增必填字段 `/runtime/timeout`。用 `"retire":{"/legacy_flag":"removed in v2"}` 和 `"defaults":{"/runtime/timeout":30}` 声明这两个变化。已有模型映射优先于默认值。
+
+在仓库根目录使用 Python 3.11+，无需安装。
+
+```bash
+python configroutefolio.py examples/retire_and_default.json --json
+```
+
+[完整输入](examples/retire_and_default.json) · [完整报告](examples/retire_and_default.report.json) · 退出码 `0` · `details.preview`
+
+```json
+{"runtime": {"model": "local", "timeout": 30}}
+```
+
+键采用最多 60 段的 JSON Pointer。只允许退役存在且未映射的源叶子，并填写非空理由。默认值只填补缺失的目标叶子，也可满足必填要求。数组和空对象视为叶子。前缀冲突仍会阻止预览。实际迁移前请复核 `details.retired` 和 `details.defaulted`。工具不会写配置文件。
+
 ## 为什么用 ConfigRouteFolio
 
 - 迁移后缺少必填叶子。
