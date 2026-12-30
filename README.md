@@ -58,7 +58,7 @@ configroutefolio examples/flagged.json
 
 ## How it works
 
-Flatten JSON object leaves as escaped JSON Pointers (arrays and empty objects are atomic). Apply one-to-one source/target mappings to a fresh target object layout, preserve value types, and report omissions, collisions, unknown mappings and path prefix conflicts.
+Map leaves one to one into a new object, preserving value types. Arrays and empty objects move as whole leaves. Omitted, duplicate or unknown sources, conflicting destinations and missing required targets make the preview `null`. A destination cannot also be an ancestor of another destination.
 
 ## Integration
 
@@ -102,7 +102,7 @@ configroutefolio examples/clean.json --json > report.json
 
 ## Input and output
 
-source JSON object; mappings [{from,to}] exact JSON Pointer paths for leaves, nonempty destination paths, optional required target leaf pointer list. No implicit copy or transformations.
+Supply a nonempty `source` object and a `mappings` list with explicit `from` and `to` pointers to leaves. An optional `required` list names mandatory destination leaves. Paths start with `/` and can have at most 60 segments. No implicit copies or value conversions occur.
 
 The table describes [clean.json](examples/clean.json) and [flagged.json](examples/flagged.json). Counts in parentheses give collection sizes. A dash marks an omitted field.
 
@@ -140,11 +140,11 @@ Use `--json` for structured output, `--version` for the installed version and `-
 
 ## Scope and limits
 
-Dry run only; no file changes or arbitrary code. Arrays are copied as whole leaves. Report includes config values, so use redacted fixtures.
+Redact sensitive values before running the preview because they appear in the report. This dry run executes no user code and writes no configuration files.
 
 ## Related work
 
-Path syntax uses [RFC 6901](https://www.rfc-editor.org/rfc/rfc6901.html). Unlike JSON Patch, the input is mapped into a separate preview instead of mutating the source.
+Paths follow [RFC 6901](https://www.rfc-editor.org/rfc/rfc6901.html). In a key, encode `~` as `~0` and `/` as `~1`. The preview is separate from the source. No JSON Patch operations are applied.
 
 ## Development
 

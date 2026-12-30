@@ -58,7 +58,7 @@ configroutefolio examples/flagged.json
 
 ## 工作原理
 
-source 为对象。mappings 用 from 和 to 声明叶节点的 JSON Pointer，可由 required 指定目标叶子。只按声明复制，数组整体迁移。
+把叶值一一映射到新对象，保留原始类型。数组和空对象按完整叶值迁移。遗漏、重复或未知的来源、目标冲突以及缺少必需目标都会使预览为 `null`。目标路径也不能同时是其他目标的祖先。
 
 ## 集成示例
 
@@ -102,7 +102,7 @@ configroutefolio examples/clean.json --json > report.json
 
 ## 输入与输出
 
-输入为 UTF-8 JSON 对象。各字段的约束见上方工作原理。
+`source` 为非空对象。`mappings` 列表逐项用 `from` 和 `to` 明确指定来源和目标叶路径。可选的 `required` 列出必需目标叶路径。路径以 `/` 开头，至多 60 段。工具不隐式复制字段或转换值。
 
 下表列出 [clean.json](examples/clean.json) 和 [flagged.json](examples/flagged.json) 的字段。括号内为集合大小，横线表示该样例未提供此字段。
 
@@ -140,7 +140,11 @@ configroutefolio [-h] [--version] [--json] input
 
 ## 适用范围与限制
 
-预览会显示配置值，请先脱敏，工具不会写回文件。
+预览报告会包含配置值，运行前请先脱敏。预演不执行用户代码，也不写入配置文件。
+
+## 相关规范
+
+路径遵循 [RFC 6901](https://www.rfc-editor.org/rfc/rfc6901.html)。键名中的 `~` 编码为 `~0`，`/` 编码为 `~1`。预览与源对象分离，不执行 JSON Patch 操作。
 
 ## 开发验证
 
