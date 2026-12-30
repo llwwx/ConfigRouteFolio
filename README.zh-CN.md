@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="assets/banner.zh-CN.svg" alt="ConfigRouteFolio · 叶节点路径映射与类型保持的配置迁移预览" width="100%">
+<img src="assets/banner.zh-CN.svg" alt="ConfigRouteFolio · 三条路径分别显示迁移、退役和默认补全" width="100%">
 
-**叶节点路径映射与类型保持的配置迁移预览**
-
-<img src="assets/badges.zh-CN.svg" alt="Python 3.11+，零运行依赖，版本 0.1.0，Ruff 0.17.8，0BSD" height="22">
+**预览配置迁移，分清已映射、主动退役及需要填入默认值的字段。**
 
 [English](README.md) · **简体中文** · [持续集成](https://github.com/llwwx/ConfigRouteFolio/actions/workflows/ci.yml)
 
 [快速开始](#快速开始) · [集成示例](#集成示例) · [输入与输出](#输入与输出) · [命令行参考](#命令行参考) · [开发验证](#开发验证)
 
 </div>
+
+有意删除旧开关和意外丢失必要配置，在差异视图中可能很相似。为每个退役字段保留**明确理由**，再核对新配置最终包含什么。
 
 ## 一分钟上手 · 迁移到字段不同的新版本
 
@@ -30,13 +30,17 @@ python configroutefolio.py examples/retire_and_default.json --json
 
 键采用最多 60 段的 JSON Pointer。只允许退役存在且未映射的源叶子，并填写非空理由。默认值只填补缺失的目标叶子，也可满足必填要求。数组和空对象视为叶子。前缀冲突仍会阻止预览。实际迁移前请复核 `details.retired` 和 `details.defaulted`。工具不会写配置文件。
 
+<img src="assets/demo.zh-CN.svg" alt="retire_and_default.json 的终端结果及退出码 0" width="100%">
+
 ## 为什么用 ConfigRouteFolio
 
 - 迁移后缺少必填叶子。
 - 多个来源写入同一路径。
 - 标量占用了嵌套对象的位置。
 
-<img src="assets/concept.zh-CN.svg" alt="通过与复核样例的字段对照 · errors" width="100%">
+<img src="assets/concept.zh-CN.svg" alt="三条路径分别显示迁移、退役和默认补全" width="100%">
+
+映射得到的 `local` 优先于默认值 `fallback`。只有 `/runtime/timeout` 使用默认值。已退役的标志仍保留在审计记录里。
 
 ## 快速开始
 
@@ -53,8 +57,6 @@ configroutefolio examples/clean.json --json
 ```bash
 configroutefolio examples/flagged.json
 ```
-
-<img src="assets/demo.zh-CN.svg" alt="ConfigRouteFolio 两组示例的终端输出及退出码 0 和 1" width="100%">
 
 ## 工作原理
 
@@ -147,6 +149,8 @@ configroutefolio [-h] [--version] [--json] input
 路径遵循 [RFC 6901](https://www.rfc-editor.org/rfc/rfc6901.html)。键名中的 `~` 编码为 `~0`，`/` 编码为 `~1`。预览与源对象分离，不执行 JSON Patch 操作。
 
 ## 开发验证
+
+<img src="assets/badges.zh-CN.svg" alt="Python 3.11+，零运行依赖，版本 0.1.0，Ruff 0.17.8，0BSD" height="22">
 
 仓库的[工作流](.github/workflows/ci.yml)覆盖 Linux、Windows、macOS 和 Python 3.11、3.12。可在干净的环境中从仓库根目录用 Bash 复核。
 

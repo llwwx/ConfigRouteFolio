@@ -1,27 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" xml:lang="zh-CN">
-<title>ConfigRouteFolio · 叶节点路径映射与类型保持的配置迁移预览</title>
-<rect x="0" y="0" width="960" height="280" fill="#0a1426" rx="20" stroke="none"/>
-<defs><pattern id="mesh" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#304565"/></pattern></defs>
-<rect x="528" y="0" width="432" height="280" fill="url(#mesh)" rx="16" stroke="none"/>
-<rect x="38" y="45" width="6" height="6" fill="#78eac6" rx="2" stroke="none"/>
-<rect x="47" y="39" width="6" height="12" fill="#78eac6" rx="2" stroke="none"/>
-<rect x="56" y="33" width="6" height="18" fill="#78eac6" rx="2" stroke="none"/>
-<text x="80" y="50" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="15" font-weight="650" fill="#78eac6" text-anchor="start">Agent 与 Harness</text>
-<text x="36" y="116" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="49" font-weight="700" fill="#eff6ff" text-anchor="start">ConfigRouteFolio</text>
-<text x="40" y="157" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="18" font-weight="400" fill="#b7c8df" text-anchor="start">叶节点路径映射与类型保持的配置迁移预览</text>
-<rect x="40" y="220" width="136" height="31" fill="#162a42" rx="15" stroke="#304363"/>
-<text x="108.0" y="241" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="500" fill="#eff6ff" text-anchor="middle">Python 3.11+</text>
-<rect x="188" y="220" width="107" height="31" fill="#162a42" rx="15" stroke="#304363"/>
-<text x="241.5" y="241" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="500" fill="#eff6ff" text-anchor="middle">本地命令行</text>
-<rect x="307" y="220" width="65" height="31" fill="#162a42" rx="15" stroke="#304363"/>
-<text x="339.5" y="241" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="500" fill="#eff6ff" text-anchor="middle">JSON</text>
-<rect x="580" y="31" width="346" height="218" fill="#132239" rx="14" stroke="#304363"/>
-<circle cx="606" cy="60" r="5" fill="#78eac6"/>
-<text x="622" y="65" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="600" fill="#b7c8df" text-anchor="start">示例对照</text>
-<rect x="600" y="82" width="305" height="1" fill="#304363" rx="0" stroke="none"/>
-<text x="602" y="115" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="19" font-weight="600" fill="#eff6ff" text-anchor="start">errors</text>
-<text x="603" y="163" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="600" fill="#6de6c4" text-anchor="start">通过</text>
-<text x="903" y="163" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="22" font-weight="650" fill="#eff6ff" text-anchor="end">0</text>
-<text x="603" y="213" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="600" fill="#ffbd7d" text-anchor="start">需复核</text>
-<text x="903" y="213" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="22" font-weight="650" fill="#eff6ff" text-anchor="end">1</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="title desc" font-family="Arial,'Helvetica Neue','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title id="title">ConfigRouteFolio</title>
+<desc id="desc">预览配置迁移，分清已映射、主动退役及需要填入默认值的字段。</desc>
+<rect x="0" y="0" width="960" height="280" rx="0" fill="#292626"/>
+<path d="M40 197V54H159L181 78H317V226H40Z" fill="#e4d5ad" stroke="#292626" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(85 38) rotate(5) scale(1)">
+<rect x="0" y="0" width="203" height="194" rx="2" fill="#f9f5ea" stroke="#292626" stroke-width="2"/>
+<text x="19" y="36" font-size="19" fill="#292626" font-weight="600" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">runtime</text>
+<text x="19" y="74" font-size="16" fill="#765139" font-weight="600" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">model</text>
+<text x="176" y="74" font-size="16" fill="#292626" font-weight="600" text-anchor="end" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">local</text>
+<rect x="19" y="109" width="160" height="4" rx="0" fill="#c6b6a0"/>
+</g>
+<path d="M37 139H333L308 241H18Z" fill="#f7b28f" stroke="#292626" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text style="white-space:pre" x="48" y="202" font-size="18" fill="#292626" font-weight="600" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">config   /   v2</text>
+<text x="384" y="61" font-size="16" fill="#e4d5ad" font-weight="700" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace" letter-spacing="0.9">迁移预览</text>
+<text x="381" y="134" font-size="53" fill="#fff6e7" font-weight="700" font-family="Georgia,'Times New Roman','Songti SC','SimSun',serif">ConfigRouteFolio</text>
+<text x="385" y="182" font-size="24" fill="#fff6e7" font-weight="500">每个旧字段的去向，</text>
+<text x="385" y="214.4" font-size="24" fill="#fff6e7" font-weight="500">每个新字段的来处。</text>
 </svg>

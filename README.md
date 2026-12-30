@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="ConfigRouteFolio · Dry-run an explicit leaf-to-leaf harness configuration migration." width="100%">
+<img src="assets/banner.svg" alt="ConfigRouteFolio · Three routes show what moves, what retires and what fills a missing value" width="100%">
 
-**Dry-run an explicit leaf-to-leaf harness configuration migration.**
-
-<img src="assets/badges.svg" alt="Python 3.11+, no dependencies, v0.1.0, Ruff 0.17.8, 0BSD" height="22">
+**Preview a config migration and distinguish mapped fields, intentional retirements and applied defaults.**
 
 **English** · [简体中文](README.zh-CN.md) · [Actions](https://github.com/llwwx/ConfigRouteFolio/actions/workflows/ci.yml)
 
 [Quick start](#quick-start) · [Integration](#integration) · [Input and output](#input-and-output) · [CLI reference](#cli-reference) · [Development](#development)
 
 </div>
+
+Dropping an obsolete flag and accidentally losing a required setting look similar in a diff. Keep **a reason for each retirement** and verify what reaches the new config.
 
 ## One minute · Migrate to a version with different fields
 
@@ -30,13 +30,17 @@ python configroutefolio.py examples/retire_and_default.json --json
 
 Use JSON Pointer keys up to 60 segments. Retire only existing, unmapped source leaves with a nonblank reason. Defaults fill missing destination leaves, including required fields. Arrays and empty objects are leaves. Prefix collisions still block the preview. Inspect `details.retired` and `details.defaulted` before applying a migration externally. No configuration files are written.
 
+<img src="assets/demo.svg" alt="retire_and_default.json · ConfigRouteFolio terminal output and exit 0" width="100%">
+
 ## Why ConfigRouteFolio?
 
 - A required leaf disappears.
 - Two sources target one path.
 - A scalar blocks a nested destination.
 
-<img src="assets/concept.svg" alt="Compare clean and flagged examples · errors" width="100%">
+<img src="assets/concept.svg" alt="Three routes show what moves, what retires and what fills a missing value" width="100%">
+
+The mapped `local` value survives its `fallback` default. Only `/runtime/timeout` receives a default. The retired flag stays in the audit record.
 
 ## Quick start
 
@@ -53,8 +57,6 @@ The next command intentionally exits with code 1. Inspect the report to see why 
 ```bash
 configroutefolio examples/flagged.json
 ```
-
-<img src="assets/demo.svg" alt="ConfigRouteFolio terminal output for both fixtures, exit codes 0 and 1" width="100%">
 
 ## How it works
 
@@ -147,6 +149,8 @@ Redact sensitive values before running the preview because they appear in the re
 Paths follow [RFC 6901](https://www.rfc-editor.org/rfc/rfc6901.html). In a key, encode `~` as `~0` and `/` as `~1`. The preview is separate from the source. No JSON Patch operations are applied.
 
 ## Development
+
+<img src="assets/badges.svg" alt="Python 3.11+, no dependencies, v0.1.0, Ruff 0.17.8, 0BSD" height="22">
 
 The [workflow](.github/workflows/ci.yml) checks Python 3.11 and 3.12 on Linux, Windows and macOS. In a fresh environment, run these commands from the repository root in Bash.
 

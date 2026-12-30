@@ -1,39 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="344" viewBox="0 0 960 344" role="img" xml:lang="zh-CN">
-<title>ConfigRouteFolio · 迁移后缺少必填叶子。</title>
-<rect x="0" y="0" width="960" height="344" fill="#0a1426" rx="18" stroke="none"/>
-<text x="32" y="43" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="23" font-weight="650" fill="#eff6ff" text-anchor="start">迁移后缺少必填叶子。</text>
-<text x="33" y="76" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="400" fill="#b7c8df" text-anchor="start">用两份输入文件对照同一组报告字段。</text>
-<rect x="30" y="99" width="440" height="218" fill="#132239" rx="14" stroke="#304363"/>
-<circle cx="54" cy="128" r="5" fill="#6de6c4"/>
-<text x="72" y="134" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="650" fill="#6de6c4" text-anchor="start">通过</text>
-<text x="448" y="134" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#b7c8df" text-anchor="end">clean.json</text>
-<rect x="49" y="149" width="400" height="1" fill="#304363" rx="0" stroke="none"/>
-<text x="51" y="181" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#b7c8df" text-anchor="start">errors</text>
-<text x="449" y="181" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="18" font-weight="650" fill="#eff6ff" text-anchor="end">0</text>
-<rect x="52" y="191" width="396" height="4" fill="#304363" rx="2" stroke="none"/>
-<text x="51" y="230" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#b7c8df" text-anchor="start">source_leaves</text>
-<text x="449" y="230" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="18" font-weight="650" fill="#eff6ff" text-anchor="end">3</text>
-<rect x="52" y="240" width="396" height="4" fill="#304363" rx="2" stroke="none"/>
-<rect x="52" y="240" width="396.0" height="4" fill="#6de6c4" rx="2" stroke="none"/>
-<text x="51" y="279" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#b7c8df" text-anchor="start">mapped_leaves</text>
-<text x="449" y="279" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="18" font-weight="650" fill="#eff6ff" text-anchor="end">3</text>
-<rect x="52" y="289" width="396" height="4" fill="#304363" rx="2" stroke="none"/>
-<rect x="52" y="289" width="396.0" height="4" fill="#6de6c4" rx="2" stroke="none"/>
-<rect x="491" y="99" width="440" height="218" fill="#132239" rx="14" stroke="#304363"/>
-<circle cx="515" cy="128" r="5" fill="#ffbd7d"/>
-<text x="533" y="134" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="650" fill="#ffbd7d" text-anchor="start">需复核</text>
-<text x="909" y="134" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#b7c8df" text-anchor="end">flagged.json</text>
-<rect x="510" y="149" width="400" height="1" fill="#304363" rx="0" stroke="none"/>
-<text x="512" y="181" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#b7c8df" text-anchor="start">errors</text>
-<text x="910" y="181" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="18" font-weight="650" fill="#eff6ff" text-anchor="end">1</text>
-<rect x="513" y="191" width="396" height="4" fill="#304363" rx="2" stroke="none"/>
-<rect x="513" y="191" width="396.0" height="4" fill="#ffbd7d" rx="2" stroke="none"/>
-<text x="512" y="230" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#b7c8df" text-anchor="start">source_leaves</text>
-<text x="910" y="230" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="18" font-weight="650" fill="#eff6ff" text-anchor="end">3</text>
-<rect x="513" y="240" width="396" height="4" fill="#304363" rx="2" stroke="none"/>
-<rect x="513" y="240" width="396.0" height="4" fill="#ffbd7d" rx="2" stroke="none"/>
-<text x="512" y="279" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#b7c8df" text-anchor="start">mapped_leaves</text>
-<text x="910" y="279" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="18" font-weight="650" fill="#eff6ff" text-anchor="end">3</text>
-<rect x="513" y="289" width="396" height="4" fill="#304363" rx="2" stroke="none"/>
-<rect x="513" y="289" width="396.0" height="4" fill="#ffbd7d" rx="2" stroke="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="352" viewBox="0 0 960 352" role="img" aria-labelledby="title desc" font-family="Arial,'Helvetica Neue','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title id="title">三条路径分别显示迁移、退役和默认补全</title>
+<desc id="desc">映射得到的 ¤local¤ 优先于默认值 ¤fallback¤。只有 ¤/runtime/timeout¤ 使用默认值。已退役的标志仍保留在审计记录里。</desc>
+<rect x="0" y="0" width="960" height="352" rx="0" fill="#f9f5ea"/>
+<text x="43" y="48" font-size="30" fill="#292626" font-weight="700" font-family="Georgia,'Times New Roman','Songti SC','SimSun',serif">每个字段的去向</text>
+<text x="916" y="47" font-size="16" fill="#765139" font-weight="600" text-anchor="end" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">retire_and_default.json</text>
+<path d="M41 81L915 81" fill="none" stroke="#292626" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.19"/>
+<text x="44" y="125" font-size="16" fill="#765139" font-weight="700" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">映射</text>
+<text x="181" y="125" font-size="20" fill="#292626" font-weight="600" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">/model</text>
+<path d="M380 120L467 120" fill="none" stroke="#765139" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M459 126L467 120L459 114" fill="none" stroke="#765139" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="501" y="125" font-size="20" fill="#292626" font-weight="600" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">/runtime/model</text>
+<text x="910" y="125" font-size="20" fill="#765139" font-weight="700" text-anchor="end" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">local</text>
+<path d="M41 167L915 167" fill="none" stroke="#292626" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.19"/>
+<text x="44" y="211" font-size="16" fill="#765139" font-weight="700" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">退役</text>
+<text x="181" y="211" font-size="20" fill="#292626" font-weight="600" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">/legacy_flag</text>
+<path d="M179 205L316 205" fill="none" stroke="#765139" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M380 206L467 206" fill="none" stroke="#765139" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M459 212L467 206L459 200" fill="none" stroke="#765139" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="501" y="211" font-size="20" fill="#292626" font-weight="600" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">removed in v2</text>
+<rect x="828" y="184" width="83" height="38" rx="4" fill="#f7b28f"/>
+<text x="870" y="209" font-size="16" fill="#292626" font-weight="600" text-anchor="middle">退役</text>
+<path d="M41 253L915 253" fill="none" stroke="#292626" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.19"/>
+<text x="44" y="297" font-size="16" fill="#765139" font-weight="700" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">补全</text>
+<text x="181" y="297" font-size="20" fill="#292626" font-weight="600" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">30</text>
+<path d="M380 292L467 292" fill="none" stroke="#765139" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M459 298L467 292L459 286" fill="none" stroke="#765139" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="501" y="297" font-size="20" fill="#292626" font-weight="600" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">/runtime/timeout</text>
+<text x="910" y="297" font-size="20" fill="#765139" font-weight="700" text-anchor="end" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">30</text>
 </svg>
